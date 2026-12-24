@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TRADELOCK</string>
+    <string name="tagline">Control Your Trading. Protect Your Funded Account.</string>
+    <string name="accessibility_service_description">Optional read-only inspection scoped exclusively to MetaTrader 5 Mobile (net.metaquotes.metatrader5) for the experimental per-account lock proof-of-concept. TRADELOCK never reads passwords, never injects clicks, and never interacts with trades.</string>
+</resources>
